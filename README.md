@@ -4,8 +4,6 @@
 
 I'm a computer science student interested in building practical AI-powered software that makes complex information and systems easier to use. My work combines AI integration, full-stack development, databases, and user-centered design.
 
-[LinkedIn](https://www.linkedin.com/in/djk1/) · [Project portfolio](#featured-projects)
-
 ## Featured Projects
 
 | Project | What I built | Technology |
@@ -17,7 +15,7 @@ I'm a computer science student interested in building practical AI-powered softw
 ## Education & Research
 
 - **Lehigh University** — Computer Science, Data Science minor; expected graduation Spring 2029.
-- Beginning research on LLM-powered agents and how language influences collective behavior in networks, with an interest in human-AI interaction.
+  Beginning research on LLM-powered agents and how language influences collective behavior in networks, with an interest in human-AI interaction.
 
 ## Experience
 
@@ -29,8 +27,3 @@ I'm a computer science student interested in building practical AI-powered softw
 - **Languages:** Java, Python, C#, SQL, C, TypeScript
 - **Web and AI:** Next.js, React, Tailwind CSS, Spring Boot, FastAPI, REST APIs, Claude API
 - **Data and tools:** PostgreSQL, SQLite, Git, GitHub, Unity
-
-## Contact
-
-- [LinkedIn](https://www.linkedin.com/in/djk1/)
-- Résumé available upon request.
